@@ -1,0 +1,32 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPARTANI — Carta digitale</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% -10%,#4a3519,#080807 55%);color:#f4ead5;font-family:Georgia,serif;padding:18px;overflow-x:hidden}
+.glow{position:fixed;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,#c9a45c22,transparent 65%);animation:pulse 6s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{50%{transform:scale(1.12);opacity:.65}}
+.card{width:min(460px,100%);border:1px solid #c9a45c;border-radius:30px;padding:36px 28px;background:linear-gradient(160deg,#211a10,#0d0c0a 55%,#19130b);box-shadow:0 35px 90px #000;text-align:center;position:relative;overflow:hidden;animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.98)}}
+.card:before{content:"";position:absolute;inset:10px;border:1px solid #c9a45c55;border-radius:22px;pointer-events:none}
+.card:after{content:"";position:absolute;top:-40%;left:-80%;width:45%;height:180%;background:linear-gradient(90deg,transparent,#fff2cf33,transparent);transform:rotate(18deg);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-80%}85%,100%{left:140%}}
+.lambda{font-size:96px;line-height:.95;color:#d4af37;text-shadow:0 0 28px #c9a45c66,0 5px 22px #000}
+h1{letter-spacing:.30em;margin:10px 0 5px;font-size:36px}.sub{letter-spacing:.20em;color:#c9a45c;font-family:Arial,sans-serif;font-size:12px}
+.name{font-size:28px;margin:30px 0 5px}.role{font-family:Arial,sans-serif;color:#d8c9a8}
+.line{height:1px;background:linear-gradient(90deg,transparent,#c9a45c,transparent);margin:24px 0}
+.services{font-family:Arial,sans-serif;line-height:1.8;font-size:15px}
+.btn{display:block;margin:12px 0;padding:16px;border-radius:15px;background:linear-gradient(135deg,#e3c47a,#b08d4f);color:#17130c;text-decoration:none;font-family:Arial,sans-serif;font-weight:800;letter-spacing:.04em;position:relative;z-index:1}
+.btn.alt{background:transparent;color:#f4ead5;border:1px solid #c9a45c}
+.qr{width:150px;height:150px;border-radius:18px;border:1px solid #c9a45c;padding:8px;background:#f4ead5;margin:18px auto 6px;display:block}
+.small{font-family:Arial,sans-serif;font-size:12px;color:#b9aa8c;line-height:1.65;position:relative;z-index:1}
+</style></head><body><div class="glow"></div><main class="card">
+<div class="lambda">Λ</div><h1>SPARTANI</h1><div class="sub">COSTRUZIONI E RISTRUTTURAZIONI</div>
+<div class="name">Vanea Pirtac</div><div class="role">Fondatore · Referente unico</div>
+<div class="line"></div>
+<div class="services">Ristrutturazioni totali chiavi in mano<br>Progettazione · Design · Energia green<br>Impianti intelligenti · Finiture premium</div>
+<div class="line"></div>
+<a class="btn" href="spartani.vcf" download>SALVA CONTATTO</a>
+<a class="btn alt" href="https://wa.me/393283076122">WHATSAPP</a>
+<a class="btn alt" href="mailto:spartanicostruzioni@gmail.com?subject=Richiesta%20sopralluogo%20SPARTANI">RICHIEDI SOPRALLUOGO</a>
+<img class="qr" src="qr-contatto-spartani.svg" alt="QR contatto SPARTANI">
+<p class="small">Inquadra il QR per salvare il contatto.<br><strong>Dalla forza, l'evoluzione.</strong><br>+39 328 307 6122 · spartanicostruzioni@gmail.com<br>spartanicostruzioni.it · Instagram @spartanicostruzioni<br>P.IVA in arrivo</p>
+</main></body></html>
